@@ -5,7 +5,7 @@ import { Toaster } from "sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import appCss from "../styles.css?url";
 import { SITE, SITE_LINK } from "@/data/site";
-import logo from "@/assets/logos.json";
+import logo from "@/assets/logos";
 import { NotFoundComponent, ErrorComponent } from "@/components/errors";
 
 const PAGE_TITLE = `${SITE.tool} - Qualifiez votre projet en 6 étapes | ${SITE.name}`;
