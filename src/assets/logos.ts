@@ -7,5 +7,5 @@ export default {
   mw: `${LOGO}/BRIEF-MW.png`,
   dc: `${LOGO}/BRIEF-DC.png`,
   dw: `${LOGO}/BRIEF-DW.png`,
-  meta: `${HERE}/all/meta/brief.avif`,
+  meta: `${HERE}/all/meta/brief.webp`,
 };
